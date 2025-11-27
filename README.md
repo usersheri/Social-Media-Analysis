@@ -3,7 +3,7 @@
 This project presents an interactive Social Media Analytics Dashboard created in Microsoft Power BI.
 The purpose of this dashboard is to analyze content performance, user engagement, platform distribution, and posting behavior using a combination of:
 
-A given Social Media dataset, and
+The source of  Social Media dataset is from Kaggle, and
 
 Additional custom tables created manually in Power BI (for region mapping, hashtag usage, content type categorization, etc.)
 
